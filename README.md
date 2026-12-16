@@ -45,4 +45,4 @@ The original implementation is preserved in branch `old`.
 
 ## Latest Raspberry Pi draw
 
-19771 · 2026-12-16T02:00:06+01:00
+18508 · 2026-12-16T04:00:05+01:00
